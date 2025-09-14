@@ -1,19 +1,58 @@
-# README
+# ToDo App (Wails + Go + JS)
 
-## About
+Простое кроссплатформенное десктопное приложение для управления задачами (To-Do List), созданное с использованием **Wails (Go + JavaScript/Vite)**.
 
-This is the official Wails Vanilla template.
+---
 
-You can configure the project by editing `wails.json`. More information about the project settings can be found
-here: https://wails.io/docs/reference/project-config
+## ✨ Возможности
 
-## Live Development
+- Добавление задач
+- Удаление задач
+- Отметка задач как выполненных / возврат в активные
+- Сохранение состояния между перезапусками (локально в `tasks.json`)
+- Фильтрация (All / Active / Done)
+- Сортировка по дате добавления (новые сверху)
+- Адаптивный интерфейс
+- Переключение темы (🌙 светлая / ☀️ тёмная, с пастельным розовым/зелёным фоном)
+- Валидация ввода (нельзя добавить пустую задачу)
 
-To run in live development mode, run `wails dev` in the project directory. This will run a Vite development
-server that will provide very fast hot reload of your frontend changes. If you want to develop in a browser
-and have access to your Go methods, there is also a dev server that runs on http://localhost:34115. Connect
-to this in your browser, and you can call your Go code from devtools.
+---
 
-## Building
+## 📸 Скриншоты
 
-To build a redistributable, production mode package, use `wails build`.
+### Главный экран
+
+![Скриншот](screenshots/main.png)
+
+### Темная тема
+
+![Скриншот](screenshots/dark.png)
+
+### Валидация ввода
+
+![Скриншот](screenshots/error.png)
+
+### Фильтрация по статусам
+
+![Скриншот](screenshots/active.png)
+![Скриншот](screenshots/done.png)
+
+---
+
+## 🎥 Видео-демо
+
+## 🚀 Установка и запуск
+
+### 1. Установить зависимости
+
+```bash
+# Перейти в папку frontend и установить JS-зависимости
+cd frontend
+npm install
+npm run build
+```
+
+```bash
+# Сгенерировать биндинги Wails
+wails generate
+```
