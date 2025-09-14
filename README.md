@@ -25,6 +25,12 @@
 
 ---
 
+## 🎥 Видео-демо
+
+https://www.youtube.com/watch?v=0pzcAIHsaPQ
+
+---
+
 ## 📸 Скриншоты
 
 ### Главный экран
@@ -45,10 +51,6 @@
 ![Скриншот](screenshots/done.png)
 
 ---
-
-## 🎥 Видео-демо
-
-https://www.youtube.com/watch?v=0pzcAIHsaPQ
 
 ## 🚀 Установка и запуск
 
