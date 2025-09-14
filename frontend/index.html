@@ -1,12 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>todo-app</title>
-</head>
-<body>
-<div id="app"></div>
-<script src="./src/main.js" type="module"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <button id="toggleTheme" title="Переключить тему">🌙</button>
+    <div id="app">
+      <header class="header">
+        <h1>To-Do List</h1>
+      </header>
+
+      <div class="input-row">
+        <input id="taskInput" type="text" placeholder="New Task..." />
+        <button id="addBtn">Add</button>
+      </div>
+
+      <p id="error" style="color: red; display: none; margin-top: 5px"></p>
+      <br />
+      <div class="filters">
+        <button id="filterAll">All</button>
+        <button id="filterActive">Active</button>
+        <button id="filterDone">Done</button>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
