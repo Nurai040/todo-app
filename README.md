@@ -66,6 +66,8 @@ npm run build
 wails generate
 ```
 
+### 2. Запуск
+
 ```bash
 # Запустить в dev-режиме
 wails dev
